@@ -1,0 +1,7 @@
+/.quarto/
+/_site/
+*_files/
+.Rproj.user
+.Rhistory
+.DS_Store
+.Renviron
