@@ -3,11 +3,10 @@ title: "Publications"
 listing:
   - id: published
     contents: data/publications.yml
-    sort: "rank desc"
+    sort:
+      - "year desc"
+      - "rank desc"
     template: _templates/pubs.ejs
-  - id: in-review
-    contents: data/manuscripts.yml
-    template: _templates/manuscripts.ejs
 ---
 
 Full and current lists are also on my research profiles:
@@ -20,15 +19,6 @@ Full and current lists are also on my research profiles:
 -->
 <a href="https://github.com/kjojess">GitHub</a>
 </p>
-
-[\* co-first author; ⁺ mentee]{.pub-note}
-
-## Submitted and in review
-
-::: {#in-review}
-:::
-
-## Published
 
 ::: {#published}
 :::

@@ -9,7 +9,9 @@ listing:
     feed: false
   - id: recent-pubs
     contents: data/publications.yml
-    sort: "rank desc"
+    sort:
+      - "year desc"
+      - "rank desc"
     max-items: 3
     template: _templates/pubs-compact.ejs
 ---

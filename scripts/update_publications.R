@@ -9,7 +9,6 @@
 # What it does:
 #   - adds new papers it finds (newest get the highest rank)
 #   - fills in missing DOIs / PMIDs on papers already listed
-#   - moves a manuscript out of data/manuscripts.yml once it is published
 #   - skips preprints and anything listed under exclude_pmids / exclude_dois
 #
 # Hand edits are never overwritten: existing entries only get empty fields
@@ -58,6 +57,13 @@ title_similarity <- function(a, b) {
   length(intersect(wa, wb)) / length(union(wa, wb))
 }
 
+# Surname of the first author, without * or ⁺ markers: "F. Lamar⁺, ..." -> "lamar"
+first_author <- function(authors) {
+  a <- trimws(strsplit(authors %||% "", ",")[[1]][1] %||% "")
+  a <- gsub("[*⁺]", "", a)
+  tolower(tail(strsplit(a, " ")[[1]], 1) %||% "")
+}
+
 # "Kelsey J." -> "K.J."
 initials <- function(given) {
   if (is.null(given) || given == "") return("")
@@ -69,7 +75,7 @@ initials <- function(given) {
 
 # PubMed style "Jesser KJ" -> "K.J. Jesser"; group names pass through
 pubmed_name <- function(n) {
-  m <- regmatches(n, regexec("^(.*) ([A-Z]{1,4})$", n))[[1]]
+  m <- regmatches(n, regexec("^(.*) (\\p{Lu}{1,4})$", n, perl = TRUE))[[1]]
   if (length(m) == 3) paste0(paste0(strsplit(m[3], "")[[1]], ".", collapse = ""), " ", m[2]) else n
 }
 
@@ -203,9 +209,14 @@ merge_works <- function(pubs, mss, works, cfg, crossref = fetch_crossref) {
 
     dois <- norm_doi(field("doi")); pmids <- field("pmid")
     sims <- vapply(pubs, function(p) title_similarity(p$title, w$title), numeric(1))
+    # Same paper with a reworded title: moderately similar title, same first
+    # author, and published within a year of the listed one
+    same_first <- vapply(pubs, function(p) first_author(p$authors) == first_author(w$authors %||% ""), logical(1))
+    near_year  <- vapply(pubs, function(p) !is.na(w$year) && abs(as.numeric(p$year %||% 0) - w$year) <= 1, logical(1))
     hit <- which((w$doi != "" & dois == w$doi) |
                  ((w$pmid %||% "") != "" & pmids == w$pmid) |
-                 (sims >= 0.75))
+                 (sims >= 0.75) |
+                 (sims >= 0.45 & same_first & near_year))
     if (length(hit) > 0) {
       i <- hit[which.max(sims[hit])]
       for (f in c("doi", "pmid")) {
@@ -226,7 +237,7 @@ merge_works <- function(pubs, mss, works, cfg, crossref = fetch_crossref) {
                   year = w$year, details = w$details %||% "", doi = w$doi %||% "",
                   pmid = w$pmid %||% "", url = "", rank = next_rank, source = cfg$source %||% "pubmed")
 
-    # Published manuscript? Keep its hand-written authors (with * and ⁺ markers)
+    # Was it listed in the optional data/manuscripts.yml? Keep that author list
     if (length(mss) > 0) {
       m_sim <- vapply(mss, function(m) title_similarity(m$title, entry$title), numeric(1))
       if (any(m_sim >= 0.75)) {
@@ -281,7 +292,7 @@ main <- function() {
     return(invisible())
   }
   write_with_header(res$pubs, pubs_path)
-  write_with_header(res$mss, mss_path)
+  if (file.exists(mss_path)) write_with_header(res$mss, mss_path)
   message(paste0(" - ", res$changes, collapse = "\n"))
 }
 
