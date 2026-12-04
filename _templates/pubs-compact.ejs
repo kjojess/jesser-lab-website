@@ -1,0 +1,9 @@
+<ul class="compact">
+<% for (const item of items) { %>
+<% const link = item.doi ? ("https://doi.org/" + item.doi) : (item.url || "publications.html"); %>
+<li <%= metadataAttrs(item) %>>
+<a href="<%- link %>"><%= item.title %></a>
+<span class="meta"><%= item.journal %>, <%= item.year %></span>
+</li>
+<% } %>
+</ul>

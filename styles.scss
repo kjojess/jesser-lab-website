@@ -1,0 +1,157 @@
+/*-- scss:defaults --*/
+
+// Palette
+$ink:    #17302E;   // river-slate text
+$paper:  #FAFBF9;   // page background
+$teal:   #0D6B6E;   // links, primary
+$amber:  #D9A42B;   // focus + small marks only
+$mist:   #E5EDEB;   // panels
+$muted:  #4F6664;
+
+// Research-area tones (also used in the hero plate)
+$tone-infection: #0D6B6E;
+$tone-amr:       #B5552F;
+$tone-microbiome:#6B7F2A;
+$tone-transmission:#3B5E8C;
+
+$body-bg: $paper;
+$body-color: $ink;
+$primary: $teal;
+$link-color: $teal;
+$navbar-bg: $paper;
+$navbar-fg: $ink;
+$navbar-hl: $teal;
+$footer-bg: $paper;
+
+$font-family-sans-serif: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Newsreader", Georgia, serif;
+$headings-font-weight: 500;
+$font-size-root: 17px;
+$line-height-base: 1.6;
+
+/*-- scss:rules --*/
+
+body { -webkit-font-smoothing: antialiased; }
+
+main.content, #quarto-document-content { max-width: 46rem; }
+.page-columns .content { }
+
+h1, h2, h3, .title {
+  font-family: $headings-font-family;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
+}
+h1.title, .quarto-title h1 { font-size: 2.6rem; font-weight: 500; }
+h2 { font-size: 1.75rem; margin-top: 2.6rem; border-bottom: none; }
+h3 { font-size: 1.25rem; margin-top: 1.8rem; }
+
+a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid $amber; outline-offset: 2px; border-radius: 2px; }
+
+.navbar { border-bottom: 1px solid $mist; }
+.navbar-brand .navbar-title {
+  font-family: $headings-font-family;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: $ink;
+}
+.navbar .nav-link { font-size: 0.95rem; }
+
+.nav-footer { border-top: 1px solid $mist; font-size: 0.85rem; color: $muted; }
+
+/* ---------- Home: hero ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+  margin: 1.5rem 0 3rem;
+}
+.hero-statement {
+  font-family: $headings-font-family;
+  font-size: clamp(2.1rem, 4.6vw, 3.25rem);
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.25rem;
+  color: $ink;
+}
+.hero-lede { font-size: 1.08rem; color: $muted; max-width: 34rem; margin: 0; }
+.hero-plate svg { width: 100%; height: auto; display: block; }
+.hero-plate figcaption { font-size: 0.8rem; color: $muted; margin-top: 0.5rem; text-align: center; }
+
+@media (max-width: 767px) {
+  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero-plate { max-width: 260px; margin: 0 auto; }
+}
+
+/* one orchestrated moment: colonies appear once on load */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-plate .colony {
+    opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: grow 900ms cubic-bezier(.2,.7,.2,1) forwards;
+  }
+  @keyframes grow { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+}
+
+/* ---------- Research areas (rule, not card) ---------- */
+.areas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 2.25rem;
+  margin: 1.25rem 0 0.5rem;
+}
+@media (max-width: 767px) { .areas { grid-template-columns: 1fr; } }
+.area { border-left: 4px solid $teal; padding: 0.1rem 0 0.1rem 1rem; }
+.area h3 { margin: 0 0 0.35rem; font-size: 1.2rem; }
+.area p { margin: 0; font-size: 0.95rem; color: $muted; }
+.area.infection    { border-color: $tone-infection; }
+.area.amr          { border-color: $tone-amr; }
+.area.microbiome   { border-color: $tone-microbiome; }
+.area.transmission { border-color: $tone-transmission; }
+
+/* ---------- Projects ---------- */
+.project { margin: 2rem 0; padding-top: 1.5rem; border-top: 1px solid $mist; }
+.project h3 { margin-top: 0; }
+.project .where { color: $muted; font-size: 0.92rem; margin: -0.2rem 0 0.6rem; }
+.tag {
+  display: inline-block; font-size: 0.78rem; padding: 0.05rem 0.55rem;
+  border-radius: 999px; background: $mist; color: $ink; margin-right: 0.3rem;
+}
+
+/* ---------- Publications ---------- */
+.pub-year {
+  font-family: $headings-font-family;
+  font-size: 1.4rem;
+  margin: 2rem 0 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid $mist;
+}
+ul.pubs { list-style: none; padding: 0; margin: 0; }
+ul.pubs li { margin: 0 0 1.1rem; padding-left: 0; }
+.pub-title { font-weight: 600; display: block; line-height: 1.35; }
+.pub-authors { display: block; font-size: 0.92rem; color: $muted; }
+.pub-authors strong { color: $ink; font-weight: 600; }
+.pub-venue { display: block; font-size: 0.92rem; font-style: italic; }
+.pub-links a { font-size: 0.85rem; margin-right: 0.75rem; }
+.pub-note { font-size: 0.85rem; color: $muted; }
+.profile-links a { margin-right: 1rem; white-space: nowrap; }
+
+/* ---------- Home: news + recent papers ---------- */
+.home-split {
+  display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 2.5rem;
+}
+@media (max-width: 767px) { .home-split { grid-template-columns: 1fr; } }
+ul.compact { list-style: none; padding: 0; }
+ul.compact li { margin-bottom: 0.9rem; }
+ul.compact .meta { display: block; font-size: 0.82rem; color: $muted; }
+
+.quarto-listing-default .listing-title { font-family: $headings-font-family; }
+
+.callout-contact {
+  background: $mist; padding: 1.25rem 1.5rem; border-radius: 6px; margin: 2rem 0;
+}
+.callout-contact p:last-child { margin-bottom: 0; }

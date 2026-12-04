@@ -1,0 +1,56 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+  render:
+    - "*.qmd"
+    - "!README.md"
+
+website:
+  title: "Jesser Lab"
+  description: "Environmental microbiology and child health at the University of Georgia."
+  # Change this if you choose a different domain
+  site-url: "https://jesserlab.org"
+  favicon: images/favicon.svg
+  open-graph: true
+  page-navigation: false
+  navbar:
+    background: light
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: News
+        href: news.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Bio
+        href: bio.qmd
+      - text: Join
+        href: join.qmd
+  page-footer:
+    left: |
+      Jesser Lab, Department of Environmental Health Science, University of Georgia College of Public Health
+    right:
+      - icon: envelope
+        href: "mailto:kelsey.jesser@uga.edu"
+        aria-label: Email
+      - icon: github
+        href: https://github.com/kjojess
+        aria-label: GitHub
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    header-includes: |
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">

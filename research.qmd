@@ -1,0 +1,82 @@
+---
+title: "Research"
+---
+
+Children in communities with limited water, sanitation, and hygiene infrastructure are exposed to enteric pathogens early and often. Many of these infections cause no symptoms, yet repeated exposure is linked to poor growth and lasting effects on health. Our work asks which microbes children encounter, where those exposures come from, and how the developing gut microbiome shapes what happens next.
+
+We work in the lab and in the field. Our methods include TaqMan array card (TAC) molecular diagnostics, quantitative PCR, amplicon and shotgun metagenomic sequencing, microbial source tracking, and epidemiological modeling. Most of our studies are long-term collaborations with partners in Ecuador and Mozambique.
+
+## Research areas
+
+::: {.areas}
+::: {.area .infection}
+### Enteric infection and child health
+We measure how often young children are infected with enteric pathogens, how long infections last, how often they overlap, and why so many cause no diarrhea. This includes intensive weekly sampling of infants and work on how pathogen and microbiome traits relate to symptoms.
+:::
+
+::: {.area .amr}
+### Antimicrobial resistance
+We track resistant bacteria and resistance genes along food chains and in households, from poultry farms and informal markets to the gut microbiomes of mothers and children, using strain-level genomics and resistome profiling.
+:::
+
+::: {.area .microbiome}
+### Gut microbiome development
+We follow how the infant gut microbiome assembles in high-exposure settings and how household environments, diet, and early colonizers such as *Bifidobacterium infantis* and *Bacteroides fragilis* relate to growth and health.
+:::
+
+::: {.area .transmission}
+### Environmental transmission
+We use microbial source tracking and environmental sampling to identify human and animal sources of fecal contamination in homes and communities, and to link those exposures to infection.
+:::
+:::
+
+## Current projects
+
+::: {.project}
+### *Bifidobacterium infantis* colonization and child health
+<p class="where">NIAID K01 career development award, 2026–2031, Principal Investigator</p>
+
+*B. infantis* is a specialist at digesting human milk and an early, influential member of the infant gut. This project studies when and how infants become colonized, how long colonization lasts, and how it influences gut microbiome maturation and child health.
+
+<span class="tag">Metagenomics</span><span class="tag">Infant microbiome</span>
+:::
+
+::: {.project}
+### ECoMiD cohort, northern Ecuador
+<p class="where">With Universidad San Francisco de Quito, University of Washington, Georgia Tech, and other partners</p>
+
+The ECoMiD cohort follows mothers and children in communities spanning a rural-urban gradient. Our work in the cohort covers enteric infection patterns, gut microbiome trajectories, household animal exposures, and microbial source tracking.
+
+<span class="tag">Birth cohort</span><span class="tag">TAC diagnostics</span><span class="tag">Microbial source tracking</span>
+:::
+
+::: {.project}
+### Poultry market hygiene in Maputo, Mozambique
+<p class="where">Funded by the Reckitt Global Hygiene Institute, Co-Investigator</p>
+
+Informal markets are an important source of poultry, and a potential route for antimicrobial-resistant and zoonotic bacteria to reach households. This project designs and evaluates a market hygiene intervention to reduce those risks. [Project page at RGHI](https://rghi.org/research/research-portfolio/testing-food-hygiene-openairmarkets-mozambique/)
+
+<span class="tag">Food safety</span><span class="tag">Antimicrobial resistance</span>
+:::
+
+::: {.project}
+### Water supply and the child gut microbiome in Beira, Mozambique
+<p class="where">Analyses within the PAASIM study</p>
+
+PAASIM evaluated an urban piped water supply intervention in Beira. Our gut microbiome analyses examine how water access and quality, household environments, and early-life factors relate to infant microbiome development, diarrhea, and growth.
+
+<span class="tag">WASH</span><span class="tag">Infant microbiome</span>
+:::
+
+::: {.project}
+### *Bacteroides fragilis* carriage and child health
+<p class="where">New collaborative project</p>
+
+Using molecular detection and metagenomic data from large epidemiological studies, this project examines how carriage of *B. fragilis* relates to child health.
+
+<span class="tag">Metagenomics</span><span class="tag">Epidemiology</span>
+:::
+
+## Collaborators
+
+Our projects are shared with many colleagues, including the Levy Research Group at the University of Washington, the Konstantinidis lab at Georgia Tech, and Universidad San Francisco de Quito.

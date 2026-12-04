@@ -1,0 +1,71 @@
+---
+pagetitle: "Jesser Lab | Environmental microbiology and child health"
+listing:
+  - id: recent-news
+    contents: news/posts
+    sort: "date desc"
+    max-items: 3
+    template: _templates/news-compact.ejs
+    feed: false
+  - id: recent-pubs
+    contents: data/publications.yml
+    sort: "rank desc"
+    max-items: 3
+    template: _templates/pubs-compact.ejs
+---
+
+::: {.hero}
+::: {.hero-copy}
+<p class="hero-statement">Microbes, environments, and the health of young children</p>
+
+<p class="hero-lede">The Jesser Lab studies how enteric pathogens, antimicrobial resistance, and the developing gut microbiome shape child health in communities where diarrheal disease is common. We combine molecular diagnostics, metagenomics, and field epidemiology with partners in Ecuador and Mozambique.</p>
+:::
+
+{{< include _plate.md >}}
+:::
+
+## What we study
+
+::: {.areas}
+::: {.area .infection}
+### Enteric infection and child health
+How often young children are infected, by which pathogens, and why many infections never cause symptoms.
+:::
+
+::: {.area .amr}
+### Antimicrobial resistance
+Resistant bacteria and resistance genes moving between animals, food, households, and children.
+:::
+
+::: {.area .microbiome}
+### Gut microbiome development
+How the infant gut microbiome assembles, and how early colonizers such as *Bifidobacterium infantis* influence growth and health.
+:::
+
+::: {.area .transmission}
+### Environmental transmission
+Microbial source tracking and environmental sampling to find where fecal contamination and exposure happen.
+:::
+:::
+
+[Read about our research and current projects](research.qmd)
+
+::: {.home-split}
+::: {}
+## News
+::: {#recent-news}
+:::
+[All news](news.qmd)
+:::
+
+::: {}
+## Recent papers
+::: {#recent-pubs}
+:::
+[All publications](publications.qmd)
+:::
+:::
+
+::: {.callout-contact}
+**Interested in joining or collaborating?** We welcome students and collaborators working at the intersection of environmental microbiology and global child health. [See opportunities](join.qmd) or email [kelsey.jesser@uga.edu](mailto:kelsey.jesser@uga.edu).
+:::

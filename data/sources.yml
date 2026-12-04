@@ -1,0 +1,26 @@
+# Where the publication updater looks for new papers.
+# source: "pubmed" (default) or "orcid"
+source: pubmed
+
+# PubMed search, written exactly as you would type it at pubmed.gov.
+# Test it there first. The date limit drops two older clinical papers by a
+# different "Jesser K", and NOT preprint[pt] skips medRxiv/bioRxiv records.
+pubmed_query: '(Jesser KJ[au] OR Jesser K[au]) AND 2010:3000[dp] NOT preprint[pt]'
+
+# Papers to never add, even if the search finds them (PubMed IDs or DOIs).
+exclude_pmids: []
+exclude_dois: []
+
+# Used only if source is "orcid". Format 0000-0000-0000-0000.
+orcid: ""
+
+# Contact email sent with API requests, as NCBI and Crossref ask.
+mailto: "kelsey.jesser@uga.edu"
+
+# Record types to include. Add "preprint" to list preprints too
+# (and remove NOT preprint[pt] from the query).
+include_types:
+  - journal-article
+
+# Earliest year to import.
+min_year: 2010

@@ -1,0 +1,34 @@
+---
+title: "Publications"
+listing:
+  - id: published
+    contents: data/publications.yml
+    sort: "rank desc"
+    template: _templates/pubs.ejs
+  - id: in-review
+    contents: data/manuscripts.yml
+    template: _templates/manuscripts.ejs
+---
+
+Full and current lists are also on my research profiles:
+
+<p class="profile-links">
+<a href="https://www.researchgate.net/profile/Kelsey-Jesser">ResearchGate</a>
+<!-- Add these once you have the links:
+<a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
+<a href="https://orcid.org/0000-0000-0000-0000">ORCID</a>
+-->
+<a href="https://github.com/kjojess">GitHub</a>
+</p>
+
+[\* co-first author; ⁺ mentee]{.pub-note}
+
+## Submitted and in review
+
+::: {#in-review}
+:::
+
+## Published
+
+::: {#published}
+:::

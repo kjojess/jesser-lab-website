@@ -1,0 +1,42 @@
+---
+title: "Kelsey Jesser, PhD"
+subtitle: "Clinical Assistant Professor, Department of Environmental Health Science, University of Georgia"
+image: images/headshot.svg
+image-alt: "Placeholder for a headshot of Kelsey Jesser"
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:kelsey.jesser@uga.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/kjojess
+    - text: ResearchGate
+      href: https://www.researchgate.net/profile/Kelsey-Jesser
+---
+
+I am an environmental microbiologist and epidemiologist studying the microbial causes of poor child health in places with a high burden of enteric disease. My work connects enteric pathogen infection, antimicrobial resistance, and gut microbiome development to the household and community environments where young children live, mainly through long-term field studies in Ecuador and Mozambique. I am Principal Investigator of an NIAID K01 career development award on *Bifidobacterium infantis* colonization and child health.
+
+I joined the University of Georgia College of Public Health in 2026, where I also serve as Undergraduate Program Director and Internship Coordinator for Environmental Health Science. Before that, I was a Clinical Research Assistant Professor and postdoctoral fellow in the Department of Environmental and Occupational Health Sciences at the University of Washington, and a postdoctoral fellow in Environmental Health at Emory University's Rollins School of Public Health, supported by NIEHS T32 fellowships.
+
+My path into public health started in the ocean. My PhD research at UNC Chapel Hill used sequencing and comparative genomics to study the ecology and virulence of *Vibrio* pathogens in North Carolina estuaries, and my master's research at Western Washington University examined iron-cycling microbial mats at a deep-sea hydrothermal vent.
+
+## Education
+
+- **PhD, Marine Sciences**, University of North Carolina at Chapel Hill, 2018
+- **MS, Biology**, Western Washington University, 2014
+- **BS, Biology** (minor in Chemistry), The College of Idaho, 2010, *summa cum laude*
+
+## Appointments
+
+- Clinical Assistant Professor, University of Georgia College of Public Health, 2026–present
+- Clinical Research Assistant Professor, University of Washington School of Public Health, 2024–2026
+- Postdoctoral Fellow, University of Washington School of Public Health, 2020–2024
+- Postdoctoral Fellow, Emory University Rollins School of Public Health, 2019–2020
+
+## Mentoring
+
+I have mentored undergraduate, MPH, MS, and PhD students in field, laboratory, and microbiome data analysis, including through the NIEHS-funded SURE-EH undergraduate research program at the University of Washington. Former mentees have gone on to the CDC's Epidemic Intelligence Service, postdoctoral fellowships, and careers in public health.

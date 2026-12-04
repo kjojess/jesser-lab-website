@@ -1,0 +1,9 @@
+<%
+const md = (s) => String(s ?? "").replace(/\\/g, "\\\\").replace(/\*/g, "\\*").replace(/_/g, "\\_");
+const boldMe = (s) => md(s).replace(/(K\.\s?J\.\s?Jesser|K\.\s?Jesser)/g, "**$1**");
+%>
+<ul class="pubs">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>><span class="pub-title"><%= md(item.title) %></span> <span class="pub-authors"><%= boldMe(item.authors) %></span> <span class="pub-venue"><%= item.status %></span><% if (item.preprint) { %> <span class="pub-links"><a href="<%= item.preprint %>">Preprint</a></span><% } %></li>
+<% } %>
+</ul>

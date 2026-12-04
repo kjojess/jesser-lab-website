@@ -1,0 +1,10 @@
+---
+title: "News"
+listing:
+  contents: news/posts
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+  categories: false
+  feed: true
+---
