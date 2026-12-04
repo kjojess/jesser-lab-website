@@ -2,15 +2,21 @@
 # When a paper is published, the updater moves it to publications.yml automatically
 # if the title matches; otherwise delete it here yourself.
 
-- title: Contribution of household environmental exposures and early-life factors to infant gut microbiome development in a low-resource setting in Mozambique
-  authors: R. Das⁺, C. Victor⁺, J. Hatt, A. Duran-Viseras, K. Konstantinidis, S. Sinharoy, L. Waller, R. Nala, M. Freeman, K. Levy, K.J. Jesser
+- title: Contribution of household environmental exposures and early-life factors
+    to infant gut microbiome development in a low-resource setting in Mozambique
+  authors: R. Das⁺, C. Victor⁺, J. Hatt, A. Duran-Viseras, K. Konstantinidis, S. Sinharoy,
+    L. Waller, R. Nala, M. Freeman, K. Levy, K.J. Jesser
   status: Submitted, Environmental Health Perspectives
   preprint: ''
-- title: Enteropathogen infections in children aged 6 to 18 months in the longitudinal ECoMiD cohort along a rural-urban gradient in Northern Ecuador
-  authors: N.A. Zhou, C. Hemlock, K.J. Jesser, C.S. Fagnant-Sperati, J. Contreras, B. Arnold, W. Cevallos, G. Trueba, G.O. Lee, J. Eisenberg, K. Levy, and the ECoMiD authorship group
+- title: Enteropathogen infections in children aged 6 to 18 months in the longitudinal
+    ECoMiD cohort along a rural-urban gradient in Northern Ecuador
+  authors: N.A. Zhou, C. Hemlock, K.J. Jesser, C.S. Fagnant-Sperati, J. Contreras,
+    B. Arnold, W. Cevallos, G. Trueba, G.O. Lee, J. Eisenberg, K. Levy, and the ECoMiD
+    authorship group
   status: In review, PLoS Neglected Tropical Diseases
   preprint: https://www.medrxiv.org/content/10.64898/2026.07.08.26357325v1
-- title: Genomovar-level resolution reveals rapid pathotype switching and genomovar-specific disease potential in diarrheagenic Escherichia coli populations in northern Ecuador
+- title: Genomovar-level resolution reveals rapid pathotype switching and genomovar-specific
+    disease potential in diarrheagenic Escherichia coli populations in northern Ecuador
   authors: D. Feistel, K.J. Jesser, K. Levy, G. Trueba, K. Konstantinidis
   status: In review, Applied and Environmental Microbiology
   preprint: ''
