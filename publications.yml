@@ -1,0 +1,263 @@
+# Published papers. The updater script (scripts/update_publications.R) adds new
+# papers from PubMed each week and fills in missing DOIs. Edit freely:
+# - Entries you edit by hand are never overwritten, only missing fields get filled.
+# - 'rank' sets the order (higher = listed first). New papers get the next rank up.
+# - Use * for co-first authors and ⁺ for mentees in the authors string.
+# - Set hide: true to keep a paper off the site.
+
+- title: 'Upper respiratory microbiome composition and associations with air pollution
+    and infant respiratory health: a longitudinal study in Guatemala'
+  authors: R. Das, A. Baldi, S. Pasricha, L.M. Thompson, A. Diaz-Artiga, L.M. Grajeda,
+    J.P. McCracken, K.J. Jesser, L. Waller, M.C. Freeman, T. Clasen, S.S. Sinharoy
+  journal: International Journal of Hygiene and Environmental Health
+  year: 2026
+  details: '276: 114843'
+  doi: 10.1016/j.ijheh.2026.114843
+  url: ''
+  rank: 20
+  source: manual
+  pmid: '42224959'
+- title: Strain-level analyses of public sequence data to characterize Escherichia
+    coli strain sharing between children and chickens in Mozambique
+  authors: N. Olson, C.A.N. Thystrup, F. Lamar, H. Muchache, J. Fafetine, J. Saide,
+    M. Milisse, D. Brito, K.J. Jesser, J. Brown, T. Hald, K. Levy, M. Freeman, M.L.
+    Nadimpalli
+  journal: One Health
+  year: 2026
+  details: '22: 101429'
+  doi: 10.1016/j.onehlt.2026.101429
+  url: ''
+  rank: 19
+  source: manual
+  pmid: '42094845'
+- title: Microbial source tracking of human and animal fecal contamination in Ecuadorian
+    households
+  authors: K.J. Jesser, V. Alban⁺, J. Gallard, A. Lobos, K. Levy, V.J. Harwood
+  journal: Applied and Environmental Microbiology
+  year: 2026
+  details: '92(1): e0169425'
+  doi: 10.1128/aem.01694-25
+  url: ''
+  rank: 18
+  source: manual
+  pmid: '41405239'
+- title: 'Child exposure to animal feces and zoonotic pathogens in northwest Ecuador:
+    a mixed-methods study'
+  authors: V. Alban M.*⁺, A.M. Ballard*, K.J. Jesser, G.O. Lee, J.N.S. Eisenberg,
+    G. Trueba, B. Caruso, K. Levy
+  journal: PLoS Neglected Tropical Diseases
+  year: 2026
+  details: '20(2): e0014019'
+  doi: 10.1371/journal.pntd.0014019
+  url: ''
+  rank: 17
+  source: manual
+  pmid: '41730045'
+- title: Environmental exposures associated with the gut microbiome and resistome
+    of pregnant women and children in Northwest Ecuador
+  authors: I. Cotto, V. Alban⁺, A. Duran-Viseras, K.J. Jesser, N. Zhou, C. Hemlock,
+    A. Ballard, C. Fagnant-Sperati, G.O. Lee, J.K. Hatt, C.J. Royer, J.N.S. Eisenberg,
+    G. Trueba, K.T. Konstantinidis, K. Levy, E.R. Fuhrmeister, and the ECoMiD Authorship
+    Group
+  journal: Nature Communications
+  year: 2025
+  details: '16: 15'
+  doi: 10.1038/s41467-025-66567-1
+  url: ''
+  rank: 16
+  source: manual
+  pmid: '41390665'
+- title: Characterization of enteric pathogens in Harare, Zimbabwe using environmental
+    surveillance and metagenomics
+  authors: S. Cheung, N.A. Zhou, V. Ruhanya, K.J. Jesser, I. Nezomba, J. Musvibe,
+    B. Manyisa, G. Nyandoro, P. Chibukira, A. Mukaratirwa, S.T. Muserere, K. Masunda,
+    A. Ong⁺, J.S. Meschke
+  journal: Journal of Water and Health
+  year: 2025
+  details: jwh2025333
+  doi: ''
+  url: ''
+  rank: 15
+  source: manual
+- title: 'Multiplex PCR detection of enteric pathogens in a community-based birth
+    cohort in Ecuador: comparison of xTAG-GPP and TaqMan array card assays'
+  authors: S.T. Ayala, L.S. Vivanco, N. Walas, K.J. Jesser, N.A. Zhou, K. Levy, B.
+    Arnold
+  journal: Open Forum Infectious Diseases
+  year: 2025
+  details: '12(2): ofaf027'
+  doi: 10.1093/ofid/ofaf027
+  url: ''
+  rank: 14
+  source: manual
+  pmid: '39917334'
+- title: Farm-to-fork changes in poultry microbiomes and resistomes in Maputo City,
+    Mozambique
+  authors: N. Olson, F. Lamar, H. Mucache, J. Fafetine, J. Saide, A. Milisse, D. Brito,
+    K.J. Jesser, K. Levy, M. Freeman, M. Nadimpalli
+  journal: mSystems
+  year: 2025
+  details: '10(1): e01037-24'
+  doi: 10.1128/msystems.01037-24
+  url: ''
+  rank: 13
+  source: manual
+  pmid: '39699181'
+- title: Environmental exposures associated with enteropathogen infection in six-month-old
+    children enrolled in the ECoMiD cohort along a rural-urban gradient in Northern
+    Ecuador
+  authors: K.J. Jesser, N.A. Zhou, C. Hemlock, M.K. Miller-Petrie, J.D. Contreras,
+    A. Ballard, A. Sosa-Moreno, M. Calvopiña, B.F. Arnold, W. Cevallos, G. Trueba,
+    G.O. Lee, J.N.S. Eisenberg, K. Levy, and the ECoMiD authorship group
+  journal: Environmental Science & Technology
+  year: 2025
+  details: '59(1): 103–118'
+  doi: 10.1021/acs.est.4c07753
+  url: ''
+  rank: 12
+  source: manual
+  pmid: '39807583'
+- title: Accumulation of microbial hazards and assessment of food hygiene associated
+    with broiler chicken processing at wet markets in Maputo, Mozambique
+  authors: F. Lamar⁺, A. Mondlane-Milisse, D.R.A. Brito, H.N. Mucache, K.J. Jesser,
+    C.S. Fagnant-Sperati, C. Victor, J.M. Fafetine, J.A.O. Saide, E.M. Fevre, M.C.
+    Mattioli, K. Levy, M. Freeman
+  journal: International Journal of Food Microbiology
+  year: 2024
+  details: '427: 110960'
+  doi: 10.1016/j.ijfoodmicro.2024.110960
+  url: ''
+  rank: 11
+  source: manual
+  pmid: '39532025'
+- title: Comparison of metagenomic and traditional methods for diagnosis of E. coli
+    enteric infections
+  authors: C. Royer*, N. Patin*, K.J. Jesser, A. Pena-Gonzalez, J.K. Hatt, G. Trueba,
+    K. Levy, K.T. Konstantinidis
+  journal: mBio
+  year: 2024
+  details: '15(4): e0342223'
+  doi: 10.1128/mbio.03422-23
+  url: ''
+  rank: 10
+  source: manual
+  pmid: '38488359'
+- title: Why are so many enteric pathogen infections asymptomatic? Pathogen and gut
+    microbiome characteristics associated with diarrhea symptoms and carriage of diarrheagenic
+    E. coli in northern Ecuador
+  authors: K.J. Jesser, G. Trueba, K.T. Konstantinidis, K. Levy
+  journal: Gut Microbes
+  year: 2023
+  details: '15(2): 2281010'
+  doi: 10.1080/19490976.2023.2281010
+  url: ''
+  rank: 9
+  source: manual
+  pmid: '37992406'
+- title: 'Quantifying Enteropathogen Contamination along Chicken Value Chains in Maputo,
+    Mozambique: A Multidisciplinary and Mixed-Methods Approach to Identifying High
+    Exposure Settings'
+  authors: F. Lamar⁺, H.N. Mucache, A. Mondlane-Milisse, K.J. Jesser, C.P. Victor⁺,
+    J.M. Fafetine, J.A.O. Saide, E. Fevre, B.A. Caruso, M.C. Freeman, K. Levy
+  journal: Environmental Health Perspectives
+  year: 2023
+  details: '131(11): 117007'
+  doi: 10.1289/ehp11761
+  url: ''
+  rank: 8
+  source: manual
+  pmid: '37962439'
+- title: Population genomics of diarrheagenic E. coli uncovers high connectivity between
+    urban and rural communities in Ecuador
+  authors: A.P. Rothstein, K.J. Jesser, D.J. Feistel, K.T. Konstantinidis, G. Trueba,
+    K. Levy
+  journal: Infection, Genetics and Evolution
+  year: 2023
+  details: '113: 105476'
+  doi: 10.1016/j.meegid.2023.105476
+  url: ''
+  rank: 7
+  source: manual
+  pmid: '37392822'
+- title: Distribution of E. coli pathotypes along an urban-rural gradient in Ecuador
+  authors: L. Montero*, S. Smith*, K.J. Jesser, M. Paez, E. Ortega, A. Pena-Gonzalez,
+    M.J. Soto-Giron, J.K. Hatt, X. Sanchez, E. Puebla, P. Endara, W. Cevallos, K.T.
+    Konstantinidis, G. Trueba, K. Levy
+  journal: American Journal of Tropical Medicine and Hygiene
+  year: 2023
+  details: tpmd230167
+  doi: 10.4269/ajtmh.23-0167
+  url: ''
+  rank: 6
+  source: manual
+  pmid: '37549901'
+- title: 'Gut microbiome, enteric infections, and child growth across a rural-urban
+    gradient: A prospective cohort study protocol'
+  authors: G.O. Lee, J. Eisenberg, J. Uruchima, G. Vasco, S. Smith, A. Van Engen,
+    C.P. Victor⁺, E. Reynolds, R. MacKay, K.J. Jesser, N. Castro, M. Calvopina, K.T.
+    Konstantinidis, W. Cevallos, G. Trueba, K. Levy
+  journal: BMJ Open
+  year: 2021
+  details: '11(10): e046241'
+  doi: 10.1136/bmjopen-2020-046241
+  url: ''
+  rank: 5
+  source: manual
+  pmid: '34686548'
+- title: Updates on defining and detecting Escherichia coli pathotypes
+  authors: K.J. Jesser, K. Levy
+  journal: Current Opinion in Infectious Diseases
+  year: 2020
+  details: '33: 372–380'
+  doi: 10.1097/qco.0000000000000665
+  url: ''
+  rank: 4
+  source: manual
+  pmid: '32773499'
+- title: Clustering of Vibrio parahaemolyticus isolates using MLST and whole-genome
+    phylogenetics and protein motif fingerprinting
+  authors: K.J. Jesser, W. Valdivia-Granda, J. Jones, R.T. Noble
+  journal: Frontiers in Public Health
+  year: 2019
+  details: '7: 66'
+  doi: 10.3389/fpubh.2019.00066
+  url: ''
+  rank: 3
+  source: manual
+  pmid: '31139608'
+- title: Vibrio ecology in the Neuse River Estuary, North Carolina, characterized
+    by next-generation amplicon sequencing of the gene encoding heat shock protein
+    60 (hsp60)
+  authors: K.J. Jesser, R.T. Noble
+  journal: Applied and Environmental Microbiology
+  year: 2018
+  details: '84(13): e00033-18'
+  doi: 10.1128/aem.00333-18
+  url: ''
+  rank: 2
+  source: manual
+  pmid: '29678912'
+- title: Quantitative PCR analysis of functional genes in iron-rich microbial mats
+    at an active hydrothermal vent system (Loihi Seamount, Hawaii)
+  authors: K.J. Jesser, H. Fullerton, K. Hager, C.L. Moyer
+  journal: Applied and Environmental Microbiology
+  year: 2015
+  details: '81: 2976–2984'
+  doi: 10.1128/aem.03608-14
+  url: ''
+  rank: 1
+  source: manual
+  pmid: '25681182'
+- title: 'Effect of diarrhea on early-life gut microbiome composition and subsequent
+    infant growth in Beira, Mozambique: analysis of the PAASIM longitudinal birth
+    cohort'
+  authors: R. Das⁺, C. Victor⁺, J.K. Hatt, A. Durán-Viseras, K.T. Konstantinidis,
+    S.S. Sinharoy, L. Waller, R. Nalá, K. Levy, M.C. Freeman, K.J. Jesser
+  journal: The American Journal of Clinical Nutrition
+  year: 2026
+  details: '124(4): 101464'
+  doi: 10.1016/j.ajcnut.2026.101464
+  pmid: '42833816'
+  url: ''
+  rank: 21
+  source: pubmed
