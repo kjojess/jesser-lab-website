@@ -28,8 +28,8 @@ website:
         href: news.qmd
       - text: Teaching
         href: teaching.qmd
-      - text: Bio
-        href: bio.qmd
+      - text: Team
+        href: team.qmd
       - text: Join
         href: join.qmd
   page-footer:
