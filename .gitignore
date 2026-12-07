@@ -6,3 +6,5 @@
 .DS_Store
 .Renviron
 .positai
+
+**/*.quarto_ipynb

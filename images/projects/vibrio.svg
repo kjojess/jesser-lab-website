@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Illustration of curved Vibrio cells above coastal water">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- water -->
+    <path d="M10 150 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#3B5E8C" stroke-width="7" opacity=".35"/>
+    <path d="M10 168 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#3B5E8C" stroke-width="7" opacity=".2"/>
+    <!-- large vibrio -->
+    <path d="M70 48 Q112 34 128 72" stroke="#3B5E8C" stroke-width="26"/>
+    <path d="M128 72 q8 18 24 14 t28 10 t26 8" stroke="#3B5E8C" stroke-width="3.5"/>
+    <!-- small vibrio left -->
+    <path d="M30 104 Q52 84 76 100" stroke="#0D6B6E" stroke-width="18"/>
+    <path d="M76 100 q12 8 22 -2 t24 -2" stroke="#0D6B6E" stroke-width="3"/>
+    <!-- small vibrio right -->
+    <path d="M150 118 Q176 102 196 120" stroke="#5C7FAE" stroke-width="16"/>
+    <path d="M196 120 q10 10 20 2 t18 4" stroke="#5C7FAE" stroke-width="3"/>
+  </g>
+</svg>

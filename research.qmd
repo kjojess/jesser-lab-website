@@ -2,6 +2,22 @@
 title: "Research"
 ---
 
+```{=html}
+<style>
+.project-logo { display: block; width: auto; height: auto; max-width: 110px; max-height: 80px; margin: 0 0 0.75rem; mix-blend-mode: multiply; }
+.project { position: relative; }
+@media (min-width: 560px) {
+  .project { padding-left: 140px; min-height: 8rem; }
+  .project-logo { position: absolute; left: 0; top: 1.75rem; margin: 0; }
+}
+@media (min-width: 992px) {
+  .project { padding-left: 190px; min-height: 9rem; }
+  .project-logo { max-width: 160px; max-height: 120px; }
+}
+</style>
+```
+
+
 We use a combination of molecular and sequence-based tools to study how environmental exposures and the gut microbiome shape enteric infection and related health consequences within field-based epidemiological studies.
 
 ## Recent and ongoing projects
@@ -9,47 +25,72 @@ We use a combination of molecular and sequence-based tools to study how environm
 ::: {.project}
 ### *Bifidobacterium infantis* colonization and child health
 
-*B. infantis* is one of the earliest colonizers of the infant gut and a promising probiotic candidate, but important questions remain about when children are colonized, which strains are most effective, and how colonization influences later microbiome development and health. With support from an NIAID K01 career development award, the Jesser lab is using stool samples and data from the ECoMiD birth cohort in Ecuador to characterize strain-resolved *B. infantis* colonization dynamics and to examine how colonization relates to enteric infection, growth, and gut microbiome maturation.
+![Illustration of a parent holding an infant](images/projects/binfantis.png){.project-logo}*B. infantis* is one of the earliest colonizers of the infant gut and a promising probiotic candidate, but important questions remain about when children are colonized, which strains are most effective, and how colonization influences later microbiome development and health. With support from an NIAID K01 career development award, the Jesser lab is using stool samples and data from the ECoMiD birth cohort in Ecuador to characterize strain-resolved *B. infantis* colonization dynamics and to examine how colonization relates to enteric infection, growth, and gut microbiome maturation.
 
-<p class="where">Funding: NIAID K01 (PI: Jesser), 2026–2031. Mentors and collaborators: Drs. Karen Levy (University of Washington), Kostas Konstantinidis (Georgia Institute of Technology), Ben Arnold (University of California San Francisco), Joe Eisenberg (University of Michigan), and Sean Gibbons (New York University).</p>
+<p class="where">Funding: NIAID K01, 2026–2031. PI: Dr. Kelsey Jesser. Mentors and collaborators: Drs. Karen Levy (University of Washington), Kostas Konstantinidis (Georgia Institute of Technology), Ben Arnold (University of California San Francisco), Joe Eisenberg (University of Michigan), and Sean Gibbons (New York University).</p>
 :::
 
 ::: {.project}
 ### ECoMiD birth cohort in Ecuador
 
-ECoMiD (Enteropatógenos, Crecimiento, Microbioma, y Diarrea) is a longitudinal birth cohort study of enteric infection, the gut microbiome, and child growth in communities along a rural-urban gradient in northern Ecuador. Field work concluded in late 2024, and our interdisciplinary team of collaborators are now analyzing how environmental exposures and the gut microbiome jointly shape infection risk, growth, and development. 
+![ECoMiD logo](images/projects/ecomid.png){.project-logo}ECoMiD (Enteropatógenos, Crecimiento, Microbioma, y Diarrea) is a longitudinal birth cohort study of enteric infection, the gut microbiome, and child growth in communities along a rural-urban gradient in northern Ecuador. Field work concluded in late 2024, and our interdisciplinary team of collaborators are now analyzing how environmental exposures and the gut microbiome jointly shape infection risk, growth, and development. 
 
-<p class="where">Funding: NIAID R01. Led by Drs. Karen Levy (University of Washington) and Joe Eisenberg (University of Michigan), in partnership with Universidad San Francisco de Quito. Collaborators include Drs. Gabriel Trueba (Universidad San Francisco de Quito), Gwen Lee (Rutgers University), Ben Arnold (University of California San Francisco), Caitlin Hemolock (University of Utah), and Kostas Konstantinidis (Georgia Institute of Technology).</p>
+<p class="where">Funding: NIAID R01. Led by Drs. Karen Levy (University of Washington) and Joe Eisenberg (University of Michigan), in partnership with Universidad San Francisco de Quito. Collaborators: Drs. Gabriel Trueba (Universidad San Francisco de Quito), Gwen Lee (Rutgers University), Ben Arnold (University of California San Francisco), Caitlin Hemolock (University of Utah), and Kostas Konstantinidis (Georgia Institute of Technology).</p>
+
+**Representative publications:**
+
+- Lee et al. 2021. *BMJ Open*. [doi](https://doi.org/10.1136/bmjopen-2020-046241)
+- Jesser et al. 2025. *Environmental Science & Technology*. [doi](https://doi.org/10.1021/acs.est.4c07753)
+- Ayala et al. 2025. *Open Forum Infectious Diseases*. [doi](https://doi.org/10.1093/ofid/ofaf027)
 :::
 
 ::: {.project}
 ### Animal exposures in ECoMiD households (AnEx)
 
-Young children in low resource settings have frequent contact with domestic animals and their feces, but the contribution of these exposures to enteric infection is poorly understood. Through AnEx, a competitive revision to the ECoMiD study, we are combining qualitative observations of how children interact with animals with microbial source tracking measurements in the same households to identify the sources and pathways of animal fecal contamination and the associations with child health outcomes.
+![AnEx logo](images/projects/anex.png){.project-logo}Young children in low resource settings have frequent contact with domestic animals and their feces, but the contribution of these exposures to enteric infection is poorly understood. Through AnEx, a competitive revision to the ECoMiD study, we are combining qualitative observations of how children interact with animals with microbial source tracking measurements in the same households to identify the sources and pathways of animal fecal contamination and the associations with child health outcomes.
 
-<p class="where">Funding: NIAID R01 competitive revision
+<p class="where">Funding: NIAID R01 competitive revision to ECoMiD. Led by Drs. Karen Levy (University of Washington) and Joe Eisenberg (University of Michigan).</p>
+
+**Representative publications:**
+
+- Jesser et al. 2026. *Applied and Environmental Microbiology*. [doi](https://doi.org/10.1128/aem.01694-25)
+- Alban et al. 2026. *PLoS Neglected Tropical Diseases*. [doi](https://doi.org/10.1371/journal.pntd.0014019)
+- Cotto et al. 2025. *Nature Communications*. [doi](https://doi.org/10.1038/s41467-025-66567-1)
 :::
 
 ::: {.project}
 ### Poultry market hygiene in Mozambique
 
-Informal markets are both an important source of nutrition and a potential route for enteric pathogens in many parts of the world. In Phase I of the CheepCheep project (Chicken Exposures and Enteric Pathogens in Children Exposed through Environmental Pathways), we measured microbial contamination along the poultry value chain in Maputo, Mozambique and found high pathogen levels in poultry products at open, informal markets. In Phase II of the project, we developed and are now evaluating a market hygiene intervention designed to reduce these risks. [More about the project from RGHI](https://rghi.org/research/research-portfolio/testing-food-hygiene-openairmarkets-mozambique/)
+![CheepCheep Moçambique logo](images/projects/cheepcheep.png){.project-logo}Informal markets are both an important source of nutrition and a potential route for enteric pathogens in many parts of the world. In Phase I of the CheepCheep project (Chicken Exposures and Enteric Pathogens in Children Exposed through Environmental Pathways), we measured microbial contamination along the poultry value chain in Maputo, Mozambique and found high pathogen levels in poultry products at open, informal markets. In Phase II of the project, we developed and are now evaluating a market hygiene intervention designed to reduce these risks. [More about the project from RGHI](https://rghi.org/research/research-portfolio/testing-food-hygiene-openairmarkets-mozambique/)
 
-<p class="where">Funding: The Gates Foundation (Phase I) and the Reckitt Global Hygiene Institute (Phase II). Led by Drs. Karen Levy (University of Washington) and Matt Freeman (Emory University), with Universidade Eduardo Mondlane and the National Health Institute of Mozambique.</p>
+<p class="where">Funding: The Gates Foundation (Phase I) and the Reckitt Global Hygiene Institute (Phase II). Led by Drs. Karen Levy (University of Washington) and Matt Freeman (Emory University), in partnership with Universidade Eduardo Mondlane and the National Health Institute of Mozambique.</p>
+
+**Representative publications:**
+
+- Lamar et al. 2023. *Environmental Health Perspectives*. [doi](https://doi.org/10.1289/ehp11761)
+- Lamar et al. 2024. *International Journal of Food Microbiology*. [doi](https://doi.org/10.1016/j.ijfoodmicro.2024.110960)
+- Olson et al. 2025. *mSystems*. [doi](https://doi.org/10.1128/msystems.01037-24)
+- Olson et al. 2026. *One Health*. [doi](https://doi.org/10.1016/j.onehlt.2026.101429)
 :::
 
 ::: {.project}
 ### Water supply and the infant gut microbiome in Mozambique
 
-The PAASIM cohort study in Beira, Mozambique evaluated the child health impacts of an urban piped water supply intervention. The Jesser lab is involved in analyses related to gut microbiome development and associations with growth, diarrhea, and environmental exposures.
+![PAASIM logo](images/projects/paasim.png){.project-logo}The PAASIM cohort study in Beira, Mozambique evaluated the child health impacts of an urban piped water supply intervention. The Jesser lab is involved in analyses related to gut microbiome development and associations with growth, diarrhea, and environmental exposures.
 
-<p class="where">Funding: NIAID R01. MPIs: Drs. Matt Freeman (Emory University) and Karen Levy (University of Washington). </p>
+<p class="where">Funding: NIAID R01. MPIs: Drs. Matt Freeman (Emory University) and Karen Levy (University of Washington).</p>
+
+**Representative publications:**
+
+- Das et al. 2026. *The American Journal of Clinical Nutrition*. [doi](https://doi.org/10.1016/j.ajcnut.2026.101464)
 :::
 
 ::: {.project}
 ### Diarrheagenic *E. coli* in Ecuador (EcoZUR)
 
-Using data and samples from the EcoZUR case-control study in Ecuador, we studied the diversity, virulence gene content, detection, and transmission of diarrheagenic *E. coli* (DEC).
+![Proyecto EcoZUR logo](images/projects/ecozur.png){.project-logo}Using data and samples from the EcoZUR case-control study in Ecuador, Dr. Jesser studied the diversity, virulence gene content, detection, and transmission of diarrheagenic *E. coli* (DEC) during her postdoc.
+
+<p class="where">Funding: NIAID K01. PI: Dr. Karen Levy (University of Washington), in partnership with Universidad San Francisco de Quito.</p>
 
 **Representative publications:**
 
@@ -61,9 +102,11 @@ Using data and samples from the EcoZUR case-control study in Ecuador, we studied
 :::
 
 ::: {.project}
-### *Vibrio* ecology in coastal waters 
+### *Vibrio* ecology in coastal waters
 
-During her doctoral research at UNC Chapel Hill, Dr. Jesser developed a novel amplicon sequencing approach targeting the *hsp60* gene to study *Vibrio* community ecology in the Neuse River Estuary and used genomic methods to characterize the diversity and virulence potential of *Vibrio parahaemolyticus* and *Vibrio vulnificus* isolates from water and shellfish.
+![Illustration of Vibrio cells](images/projects/vibrio.svg){.project-logo}During her doctoral research at UNC Chapel Hill, Dr. Jesser developed a novel amplicon sequencing approach targeting the *hsp60* gene to study *Vibrio* community ecology in the Neuse River Estuary and used genomic methods to characterize the diversity and virulence potential of *Vibrio parahaemolyticus* and *Vibrio vulnificus* isolates from water and shellfish.
+
+<p class="where">Funding: National Science Foundation (NSF AIR), the UNC Research Opportunities Initiative, and the UNC Office of the Vice Chancellor for Research. PI: Dr. Rachel Noble (University of North Carolina at Chapel Hill).</p>
 
 **Representative publications:**
 

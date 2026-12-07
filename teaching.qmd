@@ -1,8 +1,7 @@
 ---
 title: "Teaching"
 ---
-
-I teach environmental microbiology, infectious disease ecology, water and sanitation, and foundations of environmental health. My courses lean on project-based learning, real-world case studies, and peer-led discussion.
+Dr. Jesser has extensive experience teaching environmental health curriculum in both her current and previous faculty role. She uses active, project-based learning and aims to create a welcoming classroom environment.
 
 ## University of Georgia
 
@@ -13,7 +12,7 @@ A new introductory lecture and lab course that meets the life sciences general e
 The fundamentals of environmental health: energy and ecosystems, air and water pollution, toxic effects of pollution, food and agriculture, environmental justice, and the consequences of human activity.
 
 **Internship in Environmental Health Science (EHSC 3910)**, 2026
-Supervised work experience that introduces students to how environmental health is practiced.
+Supervised work experience that introduces students to how environmental health practice 
 
 ## University of Washington
 
