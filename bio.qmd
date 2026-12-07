@@ -1,22 +1,49 @@
 ---
-title: "Kelsey Jesser, PhD"
-subtitle: "Clinical Assistant Professor, Department of Environmental Health Science, University of Georgia"
-image: images/headshot.jpg
-image-alt: "Photo of Kelsey Jesser"
-about:
-  template: trestles
-  image-width: 14em
-  image-shape: rounded
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:kelsey.jesser@uga.edu
-    - icon: github
-      text: GitHub
-      href: https://github.com/kjojess
-    - text: ResearchGate
-      href: https://www.researchgate.net/profile/Kelsey-Jesser
+title: "Team"
+aliases:
+  - bio.html
 ---
 
-Kelsey Jesser is a Clinical Assistant Professor in the Department of Environmental Health Science at the University of Georgia. She is an environmental microbiologist whose research focuses on enteric pathogens and the gut microbiome, and how they shape human health. She received her PhD in Marine Sciences from the University of North Carolina at Chapel Hill and completed postdoctoral training at Emory University and the University of Washington. She was a member of the research faculty at the University of Washington before joining University of Georgia.
+```{=html}
+<style>
+.member { display: grid; grid-template-columns: 200px 1fr; gap: 2rem; align-items: start; margin: 1.5rem 0 2.5rem; }
+.member .quarto-figure, .member figure { margin: 0; }
+.member img { width: 200px; height: auto; border-radius: 14px; }
+.member h3 { margin: 0 0 0.2rem; }
+.member .role { color: #4F6664; margin: 0 0 0.9rem; }
+.member .links a { margin-right: 1.1rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  .member { grid-template-columns: 1fr; gap: 1rem; }
+  .member img { width: 160px; }
+  .member .quarto-figure { text-align: left; }
+}
+</style>
+```
 
+## Principal investigator
+
+::: {.member}
+![](images/headshot.jpg){fig-alt="Photo of Kelsey Jesser"}
+
+::: {}
+### Kelsey Jesser, PhD
+
+<p class="role">Clinical Assistant Professor, Department of Environmental Health Science, University of Georgia</p>
+
+Kelsey Jesser is an environmental microbiologist whose research focuses on enteric pathogens and the gut microbiome, and how they shape human health. She received her PhD in Marine Sciences from the University of North Carolina at Chapel Hill and completed postdoctoral training at Emory University and the University of Washington. She was a member of the research faculty at the University of Washington before joining the University of Georgia.
+
+<p class="links"><a href="mailto:kelsey.jesser@uga.edu">Email</a> <a href="https://github.com/kjojess">GitHub</a> <a href="https://www.researchgate.net/profile/Kelsey-Jesser">ResearchGate</a></p>
+:::
+:::
+
+## Lab members
+
+::: {.member}
+![](images/team/recruiting.svg){fig-alt="Placeholder for a future lab member"}
+
+::: {}
+### We're recruiting
+
+Are you interested in environmental microbiology, enteric disease, and the gut microbiome? See [Join the lab](join.qmd) for how to get in touch.
+:::
+:::
