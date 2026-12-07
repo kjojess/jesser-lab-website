@@ -18,39 +18,39 @@ listing:
 
 ::: {.hero}
 ::: {.hero-copy}
-<p class="hero-statement">Microbes, environments, and the health of young children</p>
+<p class="hero-statement">Understanding the microbial determinants of human health</p>
 
-<p class="hero-lede">The Jesser Lab studies how enteric pathogens, antimicrobial resistance, and the developing gut microbiome shape child health in communities where diarrheal disease is common. We combine molecular diagnostics, metagenomics, and field epidemiology with partners in Ecuador and Mozambique.</p>
+<p class="hero-lede">The Jesser lab works at the intersection of microbial ecology and public health to study how environmental exposures influence the gut microbiome and enteric pathogen infection. </p>
 :::
 
 {{< include _plate.md >}}
 :::
 
-## What we study
+## Research interests
 
 ::: {.areas}
-::: {.area .infection}
-### Enteric infection and child health
-How often young children are infected, by which pathogens, and why many infections never cause symptoms.
-:::
-
-::: {.area .amr}
-### Antimicrobial resistance
-Resistant bacteria and resistance genes moving between animals, food, households, and children.
-:::
-
 ::: {.area .microbiome}
-### Gut microbiome development
-How the infant gut microbiome assembles, and how early colonizers such as *Bifidobacterium infantis* influence growth and health.
+### Gut microbiome and health
+How the gut microbiome affects susceptibility to enteric infections and related health outcomes, and how beneficial microbes might be used to support healthy microbiome development.
 :::
 
 ::: {.area .transmission}
 ### Environmental transmission
-Microbial source tracking and environmental sampling to find where fecal contamination and exposure happen.
+How water, sanitation, and hygiene (WaSH) conditions, contact with animals, and other environmental exposures contribute to enteric pathogen spread and gut microbiome development.
+:::
+
+::: {.area .amr}
+### Food safety and nutrition
+How foodborne pathogens move through the environment and into human populations, and the tradeoffs between pathogen exposure and nutrition
+:::
+
+::: {.area .infection}
+### Pathogen diagnostics and surveillance
+Improving detection, diagnosis, and tracking of microbes using molecular assays, sequencing, and metagenomics, in both clinical and environmental microbiomes.
 :::
 :::
 
-[Read about our research and current projects](research.qmd)
+[Read more about our research and current projects](research.qmd)
 
 ::: {.home-split}
 ::: {}
@@ -69,5 +69,5 @@ Microbial source tracking and environmental sampling to find where fecal contami
 :::
 
 ::: {.callout-contact}
-**Interested in joining or collaborating?** We welcome students and collaborators working at the intersection of environmental microbiology and global child health. [See opportunities](join.qmd) or email [kelsey.jesser@uga.edu](mailto:kelsey.jesser@uga.edu).
+**Interested in working together?** I'm always happy to hear from students and potential collaborators. See [opportunities to join the lab](join.qmd) or email me at [kelsey.jesser@uga.edu](mailto:kelsey.jesser@uga.edu).
 :::

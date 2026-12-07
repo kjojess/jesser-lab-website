@@ -1,7 +1,0 @@
----
-title: "New paper: tracking fecal contamination in Ecuadorian homes"
-date: 2026-01-15
-description: "Microbial source tracking of human and animal fecal contamination, published in Applied and Environmental Microbiology."
----
-
-Our paper using microbial source tracking to identify human and animal sources of fecal contamination in households in Ecuador is out in *Applied and Environmental Microbiology*, with mentee Viviana Alban and collaborators in Ecuador and the US. See the [publications page](../../../publications.qmd) for the full citation.

@@ -2,81 +2,71 @@
 title: "Research"
 ---
 
-Children in communities with limited water, sanitation, and hygiene infrastructure are exposed to enteric pathogens early and often. Many of these infections cause no symptoms, yet repeated exposure is linked to poor growth and lasting effects on health. Our work asks which microbes children encounter, where those exposures come from, and how the developing gut microbiome shapes what happens next.
+We use a combination of molecular and sequence-based tools to study how environmental exposures and the gut microbiome shape enteric infection and related health consequences within field-based epidemiological studies.
 
-We work in the lab and in the field. Our methods include TaqMan array card (TAC) molecular diagnostics, quantitative PCR, amplicon and shotgun metagenomic sequencing, microbial source tracking, and epidemiological modeling. Most of our studies are long-term collaborations with partners in Ecuador and Mozambique.
-
-## Research areas
-
-::: {.areas}
-::: {.area .infection}
-### Enteric infection and child health
-We measure how often young children are infected with enteric pathogens, how long infections last, how often they overlap, and why so many cause no diarrhea. This includes intensive weekly sampling of infants and work on how pathogen and microbiome traits relate to symptoms.
-:::
-
-::: {.area .amr}
-### Antimicrobial resistance
-We track resistant bacteria and resistance genes along food chains and in households, from poultry farms and informal markets to the gut microbiomes of mothers and children, using strain-level genomics and resistome profiling.
-:::
-
-::: {.area .microbiome}
-### Gut microbiome development
-We follow how the infant gut microbiome assembles in high-exposure settings and how household environments, diet, and early colonizers such as *Bifidobacterium infantis* and *Bacteroides fragilis* relate to growth and health.
-:::
-
-::: {.area .transmission}
-### Environmental transmission
-We use microbial source tracking and environmental sampling to identify human and animal sources of fecal contamination in homes and communities, and to link those exposures to infection.
-:::
-:::
-
-## Current projects
+## Recent and ongoing projects
 
 ::: {.project}
 ### *Bifidobacterium infantis* colonization and child health
-<p class="where">NIAID K01 career development award, 2026–2031, Principal Investigator</p>
 
-*B. infantis* is a specialist at digesting human milk and an early, influential member of the infant gut. This project studies when and how infants become colonized, how long colonization lasts, and how it influences gut microbiome maturation and child health.
+*B. infantis* is one of the earliest colonizers of the infant gut and a promising probiotic candidate, but important questions remain about when children are colonized, which strains are most effective, and how colonization influences later microbiome development and health. With support from an NIAID K01 career development award, the Jesser lab is using stool samples and data from the ECoMiD birth cohort in Ecuador to characterize strain-resolved *B. infantis* colonization dynamics and to examine how colonization relates to enteric infection, growth, and gut microbiome maturation.
 
-<span class="tag">Metagenomics</span><span class="tag">Infant microbiome</span>
+<p class="where">Funding: NIAID K01 (PI: Jesser), 2026–2031. Mentors and collaborators: Drs. Karen Levy (University of Washington), Kostas Konstantinidis (Georgia Institute of Technology), Ben Arnold (University of California San Francisco), Joe Eisenberg (University of Michigan), and Sean Gibbons (New York University).</p>
 :::
 
 ::: {.project}
-### ECoMiD cohort, northern Ecuador
-<p class="where">With Universidad San Francisco de Quito, University of Washington, Georgia Tech, and other partners</p>
+### ECoMiD birth cohort in Ecuador
 
-The ECoMiD cohort follows mothers and children in communities spanning a rural-urban gradient. Our work in the cohort covers enteric infection patterns, gut microbiome trajectories, household animal exposures, and microbial source tracking.
+ECoMiD (Enteropatógenos, Crecimiento, Microbioma, y Diarrea) is a longitudinal birth cohort study of enteric infection, the gut microbiome, and child growth in communities along a rural-urban gradient in northern Ecuador. Field work concluded in late 2024, and our interdisciplinary team of collaborators are now analyzing how environmental exposures and the gut microbiome jointly shape infection risk, growth, and development. 
 
-<span class="tag">Birth cohort</span><span class="tag">TAC diagnostics</span><span class="tag">Microbial source tracking</span>
+<p class="where">Funding: NIAID R01. Led by Drs. Karen Levy (University of Washington) and Joe Eisenberg (University of Michigan), in partnership with Universidad San Francisco de Quito. Collaborators include Drs. Gabriel Trueba (Universidad San Francisco de Quito), Gwen Lee (Rutgers University), Ben Arnold (University of California San Francisco), Caitlin Hemolock (University of Utah), and Kostas Konstantinidis (Georgia Institute of Technology).</p>
 :::
 
 ::: {.project}
-### Poultry market hygiene in Maputo, Mozambique
-<p class="where">Funded by the Reckitt Global Hygiene Institute, Co-Investigator</p>
+### Animal exposures in ECoMiD households (AnEx)
 
-Informal markets are an important source of poultry, and a potential route for antimicrobial-resistant and zoonotic bacteria to reach households. This project designs and evaluates a market hygiene intervention to reduce those risks. [Project page at RGHI](https://rghi.org/research/research-portfolio/testing-food-hygiene-openairmarkets-mozambique/)
+Young children in low resource settings have frequent contact with domestic animals and their feces, but the contribution of these exposures to enteric infection is poorly understood. Through AnEx, a competitive revision to the ECoMiD study, we are combining qualitative observations of how children interact with animals with microbial source tracking measurements in the same households to identify the sources and pathways of animal fecal contamination and the associations with child health outcomes.
 
-<span class="tag">Food safety</span><span class="tag">Antimicrobial resistance</span>
+<p class="where">Funding: NIAID R01 competitive revision
 :::
 
 ::: {.project}
-### Water supply and the child gut microbiome in Beira, Mozambique
-<p class="where">Analyses within the PAASIM study</p>
+### Poultry market hygiene in Mozambique
 
-PAASIM evaluated an urban piped water supply intervention in Beira. Our gut microbiome analyses examine how water access and quality, household environments, and early-life factors relate to infant microbiome development, diarrhea, and growth.
+Informal markets are both an important source of nutrition and a potential route for enteric pathogens in many parts of the world. In Phase I of the CheepCheep project (Chicken Exposures and Enteric Pathogens in Children Exposed through Environmental Pathways), we measured microbial contamination along the poultry value chain in Maputo, Mozambique and found high pathogen levels in poultry products at open, informal markets. In Phase II of the project, we developed and are now evaluating a market hygiene intervention designed to reduce these risks. [More about the project from RGHI](https://rghi.org/research/research-portfolio/testing-food-hygiene-openairmarkets-mozambique/)
 
-<span class="tag">WASH</span><span class="tag">Infant microbiome</span>
+<p class="where">Funding: The Gates Foundation (Phase I) and the Reckitt Global Hygiene Institute (Phase II). Led by Drs. Karen Levy (University of Washington) and Matt Freeman (Emory University), with Universidade Eduardo Mondlane and the National Health Institute of Mozambique.</p>
 :::
 
 ::: {.project}
-### *Bacteroides fragilis* carriage and child health
-<p class="where">New collaborative project</p>
+### Water supply and the infant gut microbiome in Mozambique
 
-Using molecular detection and metagenomic data from large epidemiological studies, this project examines how carriage of *B. fragilis* relates to child health.
+The PAASIM cohort study in Beira, Mozambique evaluated the child health impacts of an urban piped water supply intervention. The Jesser lab is involved in analyses related to gut microbiome development and associations with growth, diarrhea, and environmental exposures.
 
-<span class="tag">Metagenomics</span><span class="tag">Epidemiology</span>
+<p class="where">Funding: NIAID R01. MPIs: Drs. Matt Freeman (Emory University) and Karen Levy (University of Washington). </p>
 :::
 
-## Collaborators
+::: {.project}
+### Diarrheagenic *E. coli* in Ecuador (EcoZUR)
 
-Our projects are shared with many colleagues, including the Levy Research Group at the University of Washington, the Konstantinidis lab at Georgia Tech, and Universidad San Francisco de Quito.
+Using data and samples from the EcoZUR case-control study in Ecuador, we studied the diversity, virulence gene content, detection, and transmission of diarrheagenic *E. coli* (DEC).
+
+**Representative publications:**
+
+- Jesser et al. 2023. *Gut Microbes*. [doi](https://doi.org/10.1080/19490976.2023.2281010)
+- Rothstein et al. 2023. *Infection, Genetics and Evolution*. [doi](https://doi.org/10.1016/j.meegid.2023.105476)
+- Montero et al. 2023. *American Journal of Tropical Medicine and Hygiene*. [doi](https://doi.org/10.4269/ajtmh.23-0167)
+- Royer et al. 2024. *mBio*. [doi](https://doi.org/10.1128/mbio.03422-23)
+- Jesser and Levy 2020. *Current Opinion in Infectious Diseases*. [doi](https://doi.org/10.1097/qco.0000000000000665)
+:::
+
+::: {.project}
+### *Vibrio* ecology in coastal waters 
+
+During her doctoral research at UNC Chapel Hill, Dr. Jesser developed a novel amplicon sequencing approach targeting the *hsp60* gene to study *Vibrio* community ecology in the Neuse River Estuary and used genomic methods to characterize the diversity and virulence potential of *Vibrio parahaemolyticus* and *Vibrio vulnificus* isolates from water and shellfish.
+
+**Representative publications:**
+
+- Jesser and Noble 2018. *Applied and Environmental Microbiology*. [doi](https://doi.org/10.1128/aem.00333-18)
+- Jesser et al. 2019. *Frontiers in Public Health*. [doi](https://doi.org/10.3389/fpubh.2019.00066)
+:::

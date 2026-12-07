@@ -9,7 +9,7 @@ project:
 
 website:
   title: "Jesser Lab"
-  description: "Environmental microbiology and child health at the University of Georgia."
+  description: "Microbial determinants of human health at the University of Georgia."
   # Change this if you choose a different domain
   site-url: "https://jesserlab.org"
   favicon: images/favicon.svg

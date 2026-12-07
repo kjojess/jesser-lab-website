@@ -1,7 +1,0 @@
----
-title: "Welcome to the Jesser Lab"
-date: 2026-12-03
-description: "The lab's new home on the web."
----
-
-The Jesser Lab now has a website. Here you'll find our [research](../../../research.qmd), [publications](../../../publications.qmd), and [opportunities to join](../../../join.qmd). The lab is part of the Department of Environmental Health Science in UGA's College of Public Health.

@@ -2,26 +2,14 @@
 title: "Join the lab"
 ---
 
-The Jesser Lab is new at the University of Georgia, and I am interested in hearing from students who want to work at the intersection of environmental microbiology, infectious disease, and global child health.
+Our group welcomes new members interested in environmental microbiology, enteric disease, and the gut microbiome.
 
-## Undergraduate students
+Prospective students, postdocs, and collaborators are encouraged to contact Dr. Jesser directly to discuss shared interests and current opportunities.
 
-UGA undergraduates can get involved through independent research, the Environmental Health Science internship course (EHSC 3910), or as lab assistants when positions are open. Prior lab experience is welcome but not required. Curiosity and reliability matter most.
+## Contact
 
-## Graduate students
-
-Prospective MS and PhD students interested in enteric pathogens, antimicrobial resistance, the gut microbiome, or microbial source tracking are welcome to get in touch. Projects can be laboratory-based, computational (microbiome and metagenomic data analysis), or a mix, using data and samples from our studies in Ecuador and Mozambique.
-
-## Postdocs and collaborators
-
-If you are interested in a postdoctoral position or a collaboration, please email me to discuss shared interests and possible funding routes.
-
-::: {.callout-contact}
-**How to get in touch**
-
-Email [kelsey.jesser@uga.edu](mailto:kelsey.jesser@uga.edu) with a short note about your interests and goals, and attach a CV. Mention any of our papers or projects that caught your attention.
-
+Kelsey Jesser\
 Department of Environmental Health Science\
 College of Public Health, University of Georgia\
-Athens, Georgia
-:::
+Athens, Georgia\
+[kelsey.jesser@uga.edu](mailto:kelsey.jesser@uga.edu)
