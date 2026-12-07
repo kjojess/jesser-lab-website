@@ -44,8 +44,6 @@ Kelsey Jesser is an environmental microbiologist whose research focuses on enter
 ::: {}
 ### We're recruiting
 
-<p class="role">Graduate students</p>
-
-The Jesser Lab is looking for graduate students interested in environmental microbiology, enteric disease, and the gut microbiome. See [Join the lab](join.qmd) for how to get in touch.
+The Jesser Lab is new at UGA and is recruiting new members interested in environmental microbiology, enteric disease, and the gut microbiome. See [Join the lab](join.qmd) for how to get in touch.
 :::
 :::
