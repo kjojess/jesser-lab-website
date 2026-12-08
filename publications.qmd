@@ -9,8 +9,6 @@ listing:
     template: _templates/pubs.ejs
 ---
 
-Full and current lists are also on my research profiles:
-
 <p class="profile-links">
 <a href="https://www.researchgate.net/profile/Kelsey-Jesser">ResearchGate</a>
 <!-- Add these once you have the links:
