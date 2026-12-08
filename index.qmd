@@ -69,5 +69,5 @@ Improving detection, diagnosis, and tracking of microbes using molecular assays,
 :::
 
 ::: {.callout-contact}
-**Interested in working together?** I'm always happy to hear from potentiall trainees and collaborators. See [opportunities to join the lab](join.qmd) or email me at [kelsey.jesser@uga.edu](mailto:kelsey.jesser@uga.edu).
+**Interested in working together?** I'm always happy to hear from potential trainees and collaborators. See [opportunities to join the lab](join.qmd) or email me at [kelsey.jesser@uga.edu](mailto:kelsey.jesser@uga.edu).
 :::
