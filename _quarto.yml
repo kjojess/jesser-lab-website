@@ -24,8 +24,6 @@ website:
         href: research.qmd
       - text: Publications
         href: publications.qmd
-      - text: News
-        href: news.qmd
       - text: Teaching
         href: teaching.qmd
       - text: Team

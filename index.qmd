@@ -1,12 +1,6 @@
 ---
 pagetitle: "Jesser Lab | Environmental microbiology and child health"
 listing:
-  - id: recent-news
-    contents: news/posts
-    sort: "date desc"
-    max-items: 3
-    template: _templates/news-compact.ejs
-    feed: false
   - id: recent-pubs
     contents: data/publications.yml
     sort:
@@ -52,21 +46,10 @@ Improving detection, diagnosis, and tracking of microbes using molecular assays,
 
 [Read more about our research and current projects](research.qmd)
 
-::: {.home-split}
-::: {}
-## News
-::: {#recent-news}
-:::
-[All news](news.qmd)
-:::
-
-::: {}
 ## Recent papers
 ::: {#recent-pubs}
 :::
 [All publications](publications.qmd)
-:::
-:::
 
 ::: {.callout-contact}
 **Interested in working together?** I'm always happy to hear from potential trainees and collaborators. See [opportunities to join the lab](join.qmd) or email me at [kelsey.jesser@uga.edu](mailto:kelsey.jesser@uga.edu).

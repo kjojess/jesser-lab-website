@@ -1,7 +1,0 @@
----
-title: "K01 award funded by NIAID"
-date: 2026-08-20
-description: "A five-year career development award to study Bifidobacterium infantis colonization and child health."
----
-
-Dr. Jesser received a K01 career development award from the National Institute of Allergy and Infectious Diseases. The project will study *Bifidobacterium infantis* colonization dynamics and how colonization influences gut microbiome maturation and child health. [More on this project](../../../research.qmd).
